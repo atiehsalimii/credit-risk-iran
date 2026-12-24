@@ -1,0 +1,20 @@
+{
+  "model": "Logistic Regression",
+  "features": [
+    "income_toman",
+    "essential_expense_toman",
+    "existing_debt_toman",
+    "requested_loan_toman",
+    "term_months",
+    "annual_rate_pct",
+    "late_payments_12m",
+    "max_days_past_due_12m",
+    "bounced_checks_24m",
+    "employment_months",
+    "employment_type",
+    "collateral_coverage_ratio",
+    "previous_loans_count"
+  ],
+  "target": "default_12m",
+  "training_data": "synthetic, simulated Iran-context records"
+}
